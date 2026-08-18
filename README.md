@@ -1,12 +1,31 @@
-- 👋 Hi, I’m @GouravSinghDosad
-- 👀 I’m interested in Website Deeveloping and Gaming
-- 🌱 I’m currently learning Backend
-- 💞️ I’m looking to collaborate on Web Development projects
-- 📫 How to reach me d.gouravsingh.941@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I'm also an influencer
+🚀 About Me
+Hi, I’m Gourav Singh Dosad — a Programmer Analyst at Cognizant Technology Solutions with hands-on experience in Automation Testing, Data Validation, and Data Analysis.
 
-<!---
-GouravSinghDosad/GouravSinghDosad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🧪 Automation Testing: 2 years of experience in Java, Python, Selenium WebDriver, and TestNG, automating 50+ test cases to boost efficiency and ensure software quality.
+
+📊 Data Analysis: Validated and analyzed 10,000+ records using SQL, NumPy, Pandas, Matplotlib, and Seaborn, delivering actionable insights.
+
+🔄 Transition to Data Science: Currently leveraging my testing background to build data-driven solutions with Machine Learning and GenAI.
+
+🛠️ Tech Stack
+Languages: Java, Python, SQL
+
+Frameworks & Libraries: Selenium WebDriver, TestNG, NumPy, Pandas, Matplotlib, Seaborn
+
+Tools & Methodologies: GitHub, Automation Testing, Manual Testing, Data Validation, GenAI
+
+📂 Featured Projects
+Automation Framework Selenium  
+Built a clean automation framework with modular test cases, reporting features, and scalable design.
+
+Insurance Claims Testing  
+Validated 100+ functional scenarios, achieving a 95% defect detection rate in critical workflows.
+
+Sales Data Analysis  
+Analyzed 10,000+ retail records, automated data cleaning pipelines, and visualized seasonal trends.
+
+Churn Modelling  
+Identified customer attrition indicators, engineered preprocessing pipelines, and built dashboards for high-risk contract types.
+
+🎯 Career Goal
+To evolve into a Data Scientist who combines QA precision with analytical depth, uncovering insights that drive business impact.
