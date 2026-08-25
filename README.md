@@ -1,31 +1,221 @@
-🚀 About Me
-Hi, I’m Gourav Singh Dosad — a Programmer Analyst at Cognizant Technology Solutions with hands-on experience in Automation Testing, Data Validation, and Data Analysis.
+# 👋 Hey, I'm Gourav Singh Dosad
 
-🧪 Automation Testing: 2 years of experience in Java, Python, Selenium WebDriver, and TestNG, automating 50+ test cases to boost efficiency and ensure software quality.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Programmer+Analyst+%40+Cognizant;Automation+Testing+%7C+Data+Analytics;Python+%7C+SQL+%7C+Machine+Learning;Building+my+way+towards+Data+Science+%F0%9F%9A%80" />
+</p>
 
-📊 Data Analysis: Validated and analyzed 10,000+ records using SQL, NumPy, Pandas, Matplotlib, and Seaborn, delivering actionable insights.
+<p align="center">
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-🔄 Transition to Data Science: Currently leveraging my testing background to build data-driven solutions with Machine Learning and GenAI.
+---
 
-🛠️ Tech Stack
-Languages: Java, Python, SQL
+## 🧑‍💻 About Me
 
-Frameworks & Libraries: Selenium WebDriver, TestNG, NumPy, Pandas, Matplotlib, Seaborn
+```python
+class Gourav:
 
-Tools & Methodologies: GitHub, Automation Testing, Manual Testing, Data Validation, GenAI
+    role = "Programmer Analyst @ Cognizant"
 
-📂 Featured Projects
-Automation Framework Selenium  
-Built a clean automation framework with modular test cases, reporting features, and scalable design.
+    experience = {
+        "Automation Testing": "2+ Years",
+        "Data Validation": "10,000+ Records",
+        "Test Automation": "50+ Test Cases"
+    }
 
-Insurance Claims Testing  
-Validated 100+ functional scenarios, achieving a 95% defect detection rate in critical workflows.
+    currently_learning = [
+        "Machine Learning",
+        "GenAI",
+        "Data Science"
+    ]
 
-Sales Data Analysis  
-Analyzed 10,000+ retail records, automated data cleaning pipelines, and visualized seasonal trends.
+    goal = "Become a Data Scientist 🚀"
+```
 
-Churn Modelling  
-Identified customer attrition indicators, engineered preprocessing pipelines, and built dashboards for high-risk contract types.
+I'm a **Programmer Analyst at Cognizant Technology Solutions** with hands-on experience in **Automation Testing, Data Validation, SQL and Data Analysis**.
 
-🎯 Career Goal
-To evolve into a Data Scientist who combines QA precision with analytical depth, uncovering insights that drive business impact.
+My current focus is shifting toward **Data Science**, where I'm combining my testing mindset with Python, analytics, Machine Learning and GenAI to build data-driven solutions.
+
+---
+
+## ⚡ Tech Stack
+
+### 💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,mysql" />
+</p>
+
+### 🧪 Testing & Automation
+
+<p>
+<img src="https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Manual%20Testing-555555?style=for-the-badge"/>
+</p>
+
+### 📊 Data & Analytics
+
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C9AFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+### 🛠️ Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GouravSinghDosad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GouravSinghDosad&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=GouravSinghDosad&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🔬 Data Science Journey
+
+```text
+Automation Testing
+       │
+       ▼
+Data Validation
+       │
+       ▼
+SQL + Python
+       │
+       ▼
+Data Analysis
+       │
+       ▼
+Machine Learning
+       │
+       ▼
+GenAI
+       │
+       ▼
+🎯 Data Scientist
+```
+
+I'm currently building deeper expertise in:
+
+* 🤖 Machine Learning
+* 🧠 Generative AI
+* 📊 Advanced Data Analysis
+* 🐍 Python for Data Science
+* 🗄️ SQL & Data Engineering fundamentals
+
+---
+
+## 📌 What I Bring
+
+<table>
+<tr>
+<td align="center">🧪<br><b>QA Mindset</b><br><sub>Precision & reliability</sub></td>
+<td align="center">📊<br><b>Analytics</b><br><sub>Data-driven decisions</sub></td>
+<td align="center">🤖<br><b>Automation</b><br><sub>Efficiency at scale</sub></td>
+<td align="center">🧠<br><b>ML & GenAI</b><br><sub>Future-focused solutions</sub></td>
+</tr>
+</table>
+
+---
+
+## 🐍 My Contribution Journey
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+---
+
+## 📚 Currently Exploring
+
+<details>
+<summary>🤖 Machine Learning</summary>
+
+* Supervised Learning
+* Unsupervised Learning
+* Feature Engineering
+* Model Evaluation
+* Data Preprocessing
+
+</details>
+
+<details>
+<summary>🧠 Generative AI</summary>
+
+* LLM fundamentals
+* Prompt Engineering
+* AI-powered applications
+* Retrieval-Augmented Generation
+* AI automation
+
+</details>
+
+<details>
+<summary>📊 Data Science</summary>
+
+* Exploratory Data Analysis
+* Statistical Analysis
+* Data Visualization
+* Predictive Modelling
+* Business Intelligence
+
+</details>
+
+---
+
+## 🎯 2026 Goals
+
+```text
+[████████████████░░░░] Data Science
+[██████████████░░░░░░] Machine Learning
+[████████████░░░░░░░░] GenAI
+[██████████████████░░] Python
+[████████████████░░░░] SQL
+```
+
+> 🚀 Building consistently. Learning continuously. Solving problems with data.
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/gouravsinghdosad/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/GouravSinghDosad">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+<p align="center">
+  <i>“Turning test cases into insights, and insights into intelligent solutions.”</i>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue" />
+</p>
